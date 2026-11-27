@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield AI – Your Digital Safety Guardian",
+  "description": "AI-powered cybersecurity guardian protecting users from SMS scams, phishing URLs, fraudulent payments, spoofed phone numbers, and global cyber threats.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
